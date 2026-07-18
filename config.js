@@ -7,7 +7,7 @@
 
 // 🔑 1. YOUR GROQ API KEY
 // Replace empty string with your actual Groq API key from https://console.groq.com/
-const GROQ_API_KEY = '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';
+const GROQ_API_KEY = 'Your API Key';
 
 // 🤖 2. AI MODEL
 // The model used for generating completions.
